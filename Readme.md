@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-This project demonstrates the design, configuration, and verification of a segmented enterprise Local Area Network (LAN) in Cisco Packet Tracer. Built around a **Star Topology**, a central Layer 3 Multilayer Switch connects seven department access switches, a dedicated Server Room switch, a Cisco CallManager Express (CME) VoIP router , and a WAN edge router. The architecture models a real-world corporate network with logical traffic isolation, Inter-VLAN Routing, converged voice and data ports, centralized server hosting, and baseline device hardening.
+This project demonstrates the design, configuration, and verification of a segmented enterprise Local Area Network (LAN) in Cisco Packet Tracer. Built around a **Star Topology**, a central Layer 3 Multilayer Switch connects seven department access switches, a dedicated Server Room switch, a Cisco CallManager Express (CME) VoIP router, and a WAN edge router. The architecture models a real-world corporate network with logical traffic isolation, Inter-VLAN Routing, converged voice and data ports, centralized server hosting, and baseline device hardening.
 
 ## 2. Project Objectives
 
