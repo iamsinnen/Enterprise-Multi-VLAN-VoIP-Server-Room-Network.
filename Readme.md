@@ -1,4 +1,4 @@
-# Enterprise Multi-VLAN, VoIP & Server Room Network (Cisco Packet Tracer)
+# Enterprise Multi-VLAN, VoIP & Server Room Network.
 
 ## 1. Project Overview
 
